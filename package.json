@@ -1,0 +1,15 @@
+{
+  "name": "atv-nodejs",
+  "version": "1.0.0",
+  "description": "Atividade UC7 qrcode",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Adryan Wallace",
+  "license": "ISC",
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  }
+}
